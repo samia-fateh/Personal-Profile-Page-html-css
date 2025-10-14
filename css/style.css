@@ -75,17 +75,16 @@ main,section{
 .main_title{
     padding-top: 50px;
     margin-left: 40px;
+    font-size: 2.2rem;
 }
 .main_line{
     width: 60px;
     height: 3px;
     background-color: blue;
-    /* margin-left: 40px; */
     margin: 20px 40px;
 }
 .main_p{
     margin-left: 40px;
-    /* margin-top: 20px; */
     text-transform: capitalize;
 }
 .main_item{
@@ -105,12 +104,10 @@ main,section{
 }
 .main_info_p{
     margin-top: 20px;
-    /* text-transform: capitalize; */
 }
 .main_content{
     display: flex;
     flex-direction: row;
-    /* justify-content: space-between; */
 }
 .main_content p{
     text-transform: capitalize;
@@ -119,16 +116,125 @@ main,section{
 .main_content i{
 color: blue;
 margin-right: 5px;
+margin-top: 20px;
+
 }
 .main_content span{
     margin-left: 15px;
 }
 .main_content h3{
     display: inline;
+    text-transform: capitalize;
 }
 .main_content2{
     margin-left: 150px;
+    margin-top: 20px;
+}
+.main_content1{
+    margin-top: 20px;
+
 }
 .main_p1{
     margin: 20px 0px;
+}
+.section1{
+    width: 100%;
+    height: 40vh;
+}
+.section-icons{
+    width: 90%;
+    height: 50vh;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 8rem;
+}
+.section-icons1{
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.section-icons1 a{
+    font-size: 1.6rem;
+    color: blue;
+}
+.section-icons p{
+    color: rgb(81, 81, 81);
+    text-transform: capitalize;
+}
+.section-icons small{
+    color: rgb(157, 157, 157);
+    display: block;
+}
+.section2{
+    background-color: rgb(230, 230, 255);
+    width: 100%;
+    height: 45vh;
+}
+.section2 h2{
+    margin-left: 40px;
+    font-size: 2rem;
+  padding-top: 20px;
+  text-transform: capitalize;
+}
+.section2 p{
+    margin-left: 40px;
+    margin-bottom: 30px;
+}
+
+.section2-content{
+    width: 90%;
+    margin-left: 40px ;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;  
+}
+.section2-container1{
+    width: 49%;
+}
+.section2-container2{
+    width: 49%;
+}
+.section2-container1 progress,.section2-container2 progress{
+    width: 100%;
+}
+.section2-content1{
+    display: flex;
+    justify-content: space-between;
+}
+.section2-div{
+    margin: 20px 0px
+}
+.section2-line{
+    width: 100%;
+    height: 8px;
+    background-color: rgb(221, 221, 221);
+    margin-top: 5px;
+}
+.line1{
+    width: 100%;
+}
+.section2-line1{
+ height: 8px;
+    background-color: blue;
+}
+.line2{
+    width: 90%;
+}
+.line3{
+    width: 75%;
+}
+.line4{
+    width: 80%;
+}.line5{
+    width: 90%;
+}.line6{
+    width: 55%;
+}
+.section2-content1 span{
+    text-transform: uppercase;
+    font-size: .9rem;
 }
