@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 20%;
+    height: 100vh;
+    background-color:black;
+    position: fixed;
+}
+.header_img img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    outline: 5px solid rgb(61, 60, 60);
+}
+.header_img{
+    text-align: center;
+   padding-top: 20px;
+}
+.header_title{
+    text-align: center;
+    text-transform: capitalize;
+    color: white;
+   margin-top: 5px;
+}
+.header_icons{
+    padding: 10px ;
+   text-align: center;
+}
+.header_icons i{
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: rgb(61, 60, 60);
+    line-height: 36px;
+    color: white;
+    font-size: 18px;
+    margin-right: 3px;
+}
+.header_icons i:hover{
+    background-color: rgb(74, 74, 246);
+}
+.header_list{
+   margin: 20px;
+   font-size: 20px;
+}
+.header_list li{
+    list-style: none;
+    margin-bottom: 30px;
+}
+.header_list i{
+    margin-right: 8px;
+}
+.header_list1:hover i{
+    color:rgb(74, 74, 246) ;
+}
+.header_list span{
+    text-transform: capitalize;
+}
+.header_list1:hover span{
+    color: white;
+}
+.header_list a{
+text-decoration: none;
+color: gray;
+}
+.header_span{
+    color: white;
+}
+main,section{
+    padding-left: 20%;
+}
+.main_title{
+    padding-top: 50px;
+    margin-left: 40px;
+}
+.main_line{
+    width: 60px;
+    height: 3px;
+    background-color: blue;
+    /* margin-left: 40px; */
+    margin: 20px 40px;
+}
+.main_p{
+    margin-left: 40px;
+    /* margin-top: 20px; */
+    text-transform: capitalize;
+}
+.main_item{
+    margin-top: 60px;
+    margin-left: 40px;
+    display: flex;
+    flex-direction: row;
+}
+.main_info{
+    margin-left: 30px;
+}
+.main_item img{
+    margin-top: 10px;
+}
+.main_info_title{
+    text-transform: capitalize;
+}
+.main_info_p{
+    margin-top: 20px;
+    /* text-transform: capitalize; */
+}
+.main_content{
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-between; */
+}
+.main_content p{
+    text-transform: capitalize;
+    margin: 20px 0px;
+}
+.main_content i{
+color: blue;
+margin-right: 5px;
+}
+.main_content span{
+    margin-left: 15px;
+}
+.main_content h3{
+    display: inline;
+}
+.main_content2{
+    margin-left: 150px;
+}
+.main_p1{
+    margin: 20px 0px;
+}
